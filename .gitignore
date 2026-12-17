@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+*~
+*.db
+*.db.gz
+*-creds.json
+/t/
+/tradebot
+/tradebot.mac
+/tradebot.linux
+/coverage.out
+/coverage.html
+/secrets.json
+/coinbase/coinbase-creds.json
+/pushover/pushover-keys.json
